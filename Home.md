@@ -1,13 +1,12 @@
-Projet Réalisé par Demarcq Alexis 2TL2 HE202384, Gavage Arthur HE202431 2TL1, Lamand Cyril HE202387, Lamand Gaylor HE202372 2TL1, Lemaire Nathan HE202437 2TL2
+Projet Réalisé par **Demarcq Alexis** 2TL2 HE202384, **Gavage Arthur** HE202431 2TL1, **Lamand Cyril** HE202387, **Lamand Gaylor** HE202372 2TL1, **Lemaire Nathan** HE202437 2TL2
 
 # Rapport intermédiaire du projet d’électronique
 
 ## Objectifs du projet basés sur l’idée du groupe 
 
-Le concept de notre projet est de simuler un mini casino qui contient plusieurs jeux. Le jeu principal est une machine à sous. Grâce à un joystick il est possible de lancer une ou plusieurs parties. Une partie consiste en une génération de 3 nombres aléatoires, chaque combinaison peut rapporter un gain potentiel. Les gains sont enregistré dans une base de données ainsi que le nombre de partie joué.
+Le concept de notre projet est de simuler un **casino** qui contient plusieurs jeux. Le jeu principal est une **machine à sous**. Grâce à un `joystick` il est possible de lancer une partie qui consiste en une génération de 3 nombres aléatoires, chaque combinaison multiplie la mise. Les gains sont ensuite enregistré dans une base de données ainsi que le nombre de partie joué qui est incrémenté.
 
 D’autres jeux seront rajoutés mais ne seront disponible qu’en ligne sur le site qui sera hébergé par notre `Pi pico W`. Il est aussi possible de joué à la machine à sous sans passer par le joystick et de passer par le site internet. Grâce à la base de données il est aussi possible de s'enregistrer avec un pseudo et avec un suivi de son gain.
-
 
 ## Objectifs personnel
 
@@ -17,7 +16,7 @@ D’autres jeux seront rajoutés mais ne seront disponible qu’en ligne sur le 
 
 * Cyril :  M’améliorer en microPython et en gestion de travail en groupe.
 
-* Gaylor : 
+* Gaylor : Améliorer ma compréhension des bases de données et renforcer ma cohésion de groupe
 
 * Nathan : Avoir assez d'argent pour que les filles m'aiment parce que c'est vraiment la galère pour le moment.
 
@@ -31,7 +30,7 @@ Nous avons choisi de nous répartir le travail par petit groupe de deux. Chacun 
 
 ### État d’avancement de la simulation
  
-Nous avons premièrement trouvé l’idée de notre projet de groupe. Certains du groupe l’ont aussi liée avec leurs projets de groupe de développement informatique III. Après avoir trouvé l’idée nous avons commencé à faire un premier code directement  sur `Wokwi`, ce qui nous permet de simuler les différents éléments électroniques et donc d'avoir un premier aperçu du rendu du code. Une fois le matériel récupéré nous avons fait les premiers tests sur une breadboard. Une fois le début de projet fonctionnel nous avons attaqué le plan sur `Fusion360`.
+Nous avons premièrement discuté de différentes idées pour notre projet de groupe et nous nous sommes mis d'accord sur l'idée de faire un casino. Certains du groupe l’ont aussi liée avec leurs projets de groupe de développement informatique III. Après avoir trouvé l’idée nous avons commencé à faire un premier code directement  sur `Wokwi`, ce qui nous permet de simuler les différents éléments électroniques et donc d'avoir un premier aperçu du rendu du code. Une fois le matériel récupéré nous avons fait les premiers tests sur une breadboard. Une fois le début de projet fonctionnel nous avons attaqué le plan sur `Fusion360`.
 
 ### État d’avancement de la programmation
 
