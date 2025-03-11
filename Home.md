@@ -26,11 +26,14 @@ Nous avons choisi de nous répartir le travail par petit groupe de deux. Chacun 
 
 ## Schéma électronique finalisé et définitif de la carte dans Fusion360
 
+![image](https://github.com/user-attachments/assets/704ccf30-3a6c-40ff-8d9c-a274de304ab1)
+
+
 ## État d’avancement général
 
 ### État d’avancement de la simulation
  
-Nous avons premièrement discuté de différentes idées pour notre projet de groupe et nous nous sommes mis d'accord sur l'idée de faire un casino. Certains du groupe l’ont aussi liée avec leurs projets de groupe de développement informatique III. Après avoir trouvé l’idée nous avons commencé à faire un premier code directement  sur `Wokwi`, ce qui nous permet de simuler les différents éléments électroniques et donc d'avoir un premier aperçu du rendu du code. Une fois le matériel récupéré nous avons fait les premiers tests sur une breadboard. Une fois le début de projet fonctionnel nous avons attaqué le plan sur `Fusion360`.
+Nous avons premièrement discuté de différentes idées pour notre projet de groupe et nous nous sommes mis d'accord sur l'idée de faire un casino. Certains du groupe l’ont aussi lié avec leur projet de groupe de développement informatique III. Après avoir trouvé l’idée nous avons commencé à faire un premier code directement  sur `Wokwi`, ce qui nous permet de simuler les différents éléments électroniques et donc d'avoir un premier aperçu du rendu du code. Une fois le matériel récupéré nous avons fait les premiers tests sur une breadboard. Une fois le début de projet fonctionnel nous avons attaqué le plan sur `Fusion360`.
 
 ### État d’avancement de la programmation
 
