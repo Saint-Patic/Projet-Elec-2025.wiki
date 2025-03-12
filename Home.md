@@ -10,7 +10,7 @@ D’autres jeux seront rajoutés mais ne seront disponible qu’en ligne sur le 
 
 ## Objectifs personnel
 
-* Alexis : Ouvrir mon casino et rafler tout l’argent !
+* Alexis : Approfondir mes compétences en électronique et en programmation.
 
 * Arthur : M’améliorer en base de données et en gestion de travail en groupe.
 
