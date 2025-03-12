@@ -1,4 +1,9 @@
-Projet Réalisé par **Demarcq Alexis** 2TL2 HE202384, **Gavage Arthur** HE202431 2TL1, **Lamand Cyril** HE202387, **Lamand Gaylor** HE202372 2TL1, **Lemaire Nathan** HE202437 2TL2
+Projet Réalisé par 
+* **Demarcq Alexis** 2TL2 HE202384
+* **Gavage Arthur** HE202431 2TL1
+* **Lamand Cyril** HE202387
+* **Lamand Gaylor** HE202372 2TL1
+* **Lemaire Nathan** HE202437 2TL2
 
 # Rapport intermédiaire du projet d’électronique
 
