@@ -22,8 +22,13 @@ D’autres jeux seront rajoutés mais ne seront disponible qu’en ligne sur le 
 
 ## Répartition du travail au sein du groupe : 
 
-Nous avons choisi de nous répartir le travail par petit groupe de deux. Chacun effectue une tâche principale avec l’aide d’un autre membre du groupe. Nathan s’est principalement occupé du code et de la maquette effectuée sur `Wokwi`. Alexis lui s’est occupé de reproduire la maquette sur une breadboard et sur `Fusion360`. Arthur lui est en train de préparer l’interface du site internet, Gaylor lui s’occupe de la création de la base de données. Et Cyril s’occupe du rapport écrit. Mais tout le monde essaye de participer à toute les tâches pour gagner en efficacité et aider les autres membres à repérer des erreurs et améliorer les idées. 
+Concernant la répartition du travail, nous avons opté pour une division de thème par étudiant. Chaque étudiant est en charge de cette partie mais les autres membres du groupe l'aide si besoin : 
 
+- Nathan s'occupe du code micropython et aide au câblage du circuit. Il a aussi fait la simulation wokwi
+- Cyril s'est occupé du rapport et a servi d'esclave à Nathan
+- Alexis a demandé de faire la partie Fusion360 et a aidé à la simulation wokwi
+- Arthur a aidé Alexis et s'occupera du site web
+- Gaylor travaille sur la base de données du projet
 ## Schéma électronique finalisé et définitif de la carte dans Fusion360
 
 ![image](https://github.com/user-attachments/assets/704ccf30-3a6c-40ff-8d9c-a274de304ab1)
