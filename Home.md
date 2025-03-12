@@ -18,11 +18,11 @@ D’autres jeux seront rajoutés mais ne seront disponible qu’en ligne sur le 
 
 * Gaylor : Améliorer ma compréhension des bases de données et renforcer ma cohésion de groupe
 
-* Nathan : Avoir assez d'argent pour que les filles m'aiment parce que c'est vraiment la galère pour le moment.
+* Nathan : Grâce à ce projet, je compte améliorer mes compétences et ma logique en programmation en travaillant sur un sujet que je connais moins bien. Utiliser les composants électroniques apporte aussi un plus car même si ça peut être énervant, y travailler reste amusant. 
 
 ## Répartition du travail au sein du groupe : 
 
-Nous avons choisi de nous répartir le travail par petit groupe de deux. Chacun effectue une tâche principale avec l’aide d’un autre membre du groupe. Nathan s’est principalement occupé du code et de la maquette effectuée sur `Wokwi`. Alexis lui s’est occupé de reproduire la maquette sur une breadboard et  sur `Fusion360`. Arthur lui est en train de préparer l’interface du site internet, Gaylor lui s’occupe de la création de la base de données. Et Cyril s’occupe du rapport écrit. Mais tout le monde essaye de participer à toute les tâches pour gagner en efficacité et aider les autres membres à repérer des erreurs et améliorer les idées. 
+Nous avons choisi de nous répartir le travail par petit groupe de deux. Chacun effectue une tâche principale avec l’aide d’un autre membre du groupe. Nathan s’est principalement occupé du code et de la maquette effectuée sur `Wokwi`. Alexis lui s’est occupé de reproduire la maquette sur une breadboard et sur `Fusion360`. Arthur lui est en train de préparer l’interface du site internet, Gaylor lui s’occupe de la création de la base de données. Et Cyril s’occupe du rapport écrit. Mais tout le monde essaye de participer à toute les tâches pour gagner en efficacité et aider les autres membres à repérer des erreurs et améliorer les idées. 
 
 ## Schéma électronique finalisé et définitif de la carte dans Fusion360
 
