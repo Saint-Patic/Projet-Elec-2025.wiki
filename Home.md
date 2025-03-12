@@ -42,6 +42,7 @@ Nous avons premièrement discuté de différentes idées pour notre projet de gr
 
 ### État d’avancement de la programmation
 
-Pour la partie plus programmation, le code du jeu en lui même est fonctionnel. On est capable de lancer un nombre de partie en fonction de la mise puis de générer 3 nombres aléatoire, déterminer le gain, l'afficher et recommencer une autre partie et tout cela à partir du matériel physique (un `joystick`, plusieurs `afficheurs 7seg` et un `écran LCD`).
+Pour la partie plus programmation, le code du jeu en lui même est fonctionnel. On est capable de lancer une partie puis déterminer le gain (plus la combinaison est rare, plus le gain est grand), l'afficher et recommencer une autre partie et tout cela à partir du matériel physique (un `joystick`, plusieurs `afficheurs 7seg` et un `écran LCD`).
 
 Nous devons encore améliorer notre génération aléatoire, implémenter la base de données et le site internet mais nous n'avons pas besoin de ça pour faire notre `PCB`. 
+La génération des chiffres aléatoires se fait pour l'instant via la fonction randint du package random mais on essayerait de faire un autre algorithme pour générer les chiffres
