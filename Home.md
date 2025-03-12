@@ -36,7 +36,7 @@ Concernant la répartition du travail, nous avons opté pour une division de th�
 - Gaylor travaille sur la base de données du projet
 ## Schéma électronique finalisé et définitif de la carte dans Fusion360
 
-![image](https://github.com/user-attachments/assets/704ccf30-3a6c-40ff-8d9c-a274de304ab1)
+![image](https://github.com/user-attachments/assets/21acbe8e-8f09-42a6-8963-721bf1a257ce)
 
 
 ## État d’avancement général
